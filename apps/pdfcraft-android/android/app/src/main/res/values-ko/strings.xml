@@ -1,0 +1,1222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  PdfCraft's text, in Korean (한국어).
+-->
+<resources>
+    <string name="open_with">PdfCraft에서 열기</string>
+
+    <!-- Shared: buttons and words used on many screens -->
+    <string name="common_ok">확인</string>
+    <string name="common_cancel">취소</string>
+    <string name="common_done">완료</string>
+    <string name="common_save">저장</string>
+    <string name="common_save_copy">사본 저장</string>
+    <string name="common_delete">삭제</string>
+    <string name="common_back">뒤로</string>
+    <string name="common_share">공유</string>
+    <string name="common_open">열기</string>
+    <string name="common_create">만들기</string>
+    <string name="common_clear">지우기</string>
+    <string name="common_rename">이름 바꾸기</string>
+    <string name="common_undo">실행 취소</string>
+    <string name="common_redo">다시 실행</string>
+    <string name="common_play">재생</string>
+    <string name="common_pause">일시 정지</string>
+    <string name="common_sign">서명</string>
+    <string name="common_post">게시</string>
+    <string name="common_more_options">추가 옵션</string>
+    <string name="common_password">비밀번호</string>
+    <string name="common_your_name">이름</string>
+    <string name="common_file_name">파일 이름</string>
+    <string name="common_today">오늘</string>
+    <string name="common_yesterday">어제</string>
+
+    <!-- Shared: tool names -->
+    <string name="common_tool_edit_pdf">PDF 편집</string>
+    <string name="common_tool_read_aloud">소리내어 읽기</string>
+    <string name="common_tool_combine">파일 합치기</string>
+    <string name="common_tool_set_password">비밀번호 설정</string>
+    <string name="common_tool_organize">페이지 구성</string>
+    <string name="common_tool_create_pdf">PDF 만들기</string>
+    <string name="common_tool_compress">PDF 압축</string>
+    <string name="common_tool_export">PDF 내보내기</string>
+    <string name="common_tool_crop">페이지 자르기</string>
+    <string name="common_tool_fill_sign">채우기 및 서명</string>
+    <string name="common_tool_scan">스캔</string>
+    <string name="common_tool_more_tools">도구 더보기</string>
+    <string name="common_tool_recognize_text">텍스트 인식</string>
+    <string name="common_tool_comment">주석</string>
+    <string name="common_tool_highlight">강조 표시</string>
+    <string name="common_tool_underline">밑줄</string>
+    <string name="common_tool_draw">그리기</string>
+    <string name="common_tool_sign_digital_id">디지털 ID로 서명</string>
+
+    <!-- Shared: messages -->
+    <string name="common_file_unreadable">파일을 읽을 수 없습니다.</string>
+    <string name="common_wrong_password">비밀번호가 올바르지 않습니다.</string>
+
+    <!-- ================================================================== -->
+    <!-- Home, Files, Tools and Search, the tool screens, settings and shared dialogs -->
+    <!-- ================================================================== -->
+    <!-- Home: the bottom bar's tabs (also the Files and Tools screens' titles) -->
+    <string name="home_tab_home">홈</string>
+    <string name="home_tab_files">파일</string>
+    <string name="home_tab_tools">도구</string>
+    <string name="home_tab_search">검색</string>
+
+    <!-- Home: header, welcome and the file lists -->
+    <string name="home_settings">설정</string>
+    <string name="home_welcome">환영합니다</string>
+    <string name="home_welcome_back">다시 오신 것을 환영합니다</string>
+    <string name="home_start_with_tool">도구로 시작하기</string>
+    <!-- Tabs over Home's file list -->
+    <string name="home_list_recent">최근 항목</string>
+    <string name="home_list_starred">별표 표시</string>
+    <string name="home_list_on_device">기기 내 파일</string>
+    <string name="home_list_view">목록 보기</string>
+    <string name="home_grid_view">격자 보기</string>
+    <string name="home_clear_recent">최근 항목 지우기</string>
+    <string name="home_sort_by_name">이름순 정렬</string>
+    <string name="home_sort_by_date">날짜순 정렬</string>
+    <string name="home_other_files">이 기기의 다른 파일</string>
+    <string name="home_open_file">파일 열기</string>
+    <string name="home_new_scan">새 스캔</string>
+
+    <!-- Home: empty lists -->
+    <string name="home_no_recent_title">최근 파일 없음</string>
+    <string name="home_no_recent_body">열어 본 파일이 여기에 표시됩니다.</string>
+    <string name="home_no_starred_title">별표 표시된 파일 없음</string>
+    <string name="home_no_starred_body">파일 메뉴에서 별표를 누르면 여기에서 빠르게 찾을 수 있습니다.</string>
+    <string name="home_device_files_title">기기의 파일</string>
+    <string name="home_device_files_body">Documents나 Download 안의 하위 폴더 등 PDF 목록을 불러올 폴더를 선택하세요. 어디서든 연 파일은 최근 항목에 남습니다.</string>
+    <!-- On this device, before any folder is added: the longer explanation -->
+    <string name="home_device_files_body_long">Documents나 Download 안의 하위 폴더 등 PDF 목록을 불러올 폴더를 선택하세요(Android 정책상 Download 폴더 전체를 불러올 수는 없습니다). PdfCraft는 선택한 폴더만 확인하며, 어디서든 연 파일은 최근 항목에 남습니다.</string>
+    <string name="home_no_pdfs_title">폴더에 PDF가 없습니다</string>
+    <string name="home_no_pdfs_body">추가한 폴더 안의 PDF 파일이 여기에 표시됩니다.</string>
+    <string name="home_add_folder">폴더 추가</string>
+
+    <!-- Home: a file's row, and when it was last opened -->
+    <string name="home_just_now">방금 전</string>
+    <!-- Accessibility label of the star icon on a starred file -->
+    <string name="home_starred_description">별표 표시됨</string>
+    <!-- Accessibility label of the location icon; %1$s is the folder the file is in -->
+    <string name="home_stored_on">%1$s에 저장됨</string>
+    <!-- Accessibility label of a file's menu button; %1$s is the file name -->
+    <string name="home_more_options_for">%1$s 추가 옵션</string>
+
+    <!-- Home: ticked files -->
+    <string name="home_clear_selection">선택 해제</string>
+    <plurals name="home_files_selected">
+        <item quantity="one">%d개 파일 선택됨</item>
+        <item quantity="other">%d개 파일 선택됨</item>
+    </plurals>
+    <string name="home_remove_from_recent">최근 항목에서 제거</string>
+    <plurals name="home_delete_files_title">
+        <item quantity="one">%d개 파일을 삭제할까요?</item>
+        <item quantity="other">%d개 파일을 삭제할까요?</item>
+    </plurals>
+    <string name="home_delete_files_body">이 기기에서 영구적으로 제거됩니다.</string>
+    <string name="home_clear_recent_title">최근 파일 목록을 지울까요?</string>
+    <string name="home_clear_recent_body">최근 파일 목록만 지워지며 실제 파일은 그대로 유지됩니다.</string>
+
+    <!-- A file's menu sheet -->
+    <!-- Opens Export PDF for this file; the three dots mean more choices follow -->
+    <string name="home_export_as">다른 형식으로 내보내기...</string>
+    <string name="home_print">인쇄</string>
+    <string name="home_open_with">다른 앱으로 열기</string>
+    <!-- Verb: add the file to Starred -->
+    <string name="home_star">별표 추가</string>
+    <!-- Verb: take the file off Starred -->
+    <string name="home_unstar">별표 해제</string>
+    <!-- Verb: make a copy of the file next to it -->
+    <string name="home_duplicate">복제</string>
+    <string name="home_enter_name">이름 입력</string>
+    <string name="home_delete_file_title">파일을 삭제할까요?</string>
+    <!-- %1$s is the file name -->
+    <string name="home_delete_file_body">\'%1$s\' 파일을 영구적으로 삭제하시겠습니까?</string>
+
+    <!-- Files tab -->
+    <string name="home_on_this_device">이 기기</string>
+    <string name="home_photos">사진</string>
+    <string name="home_look_in_other_folders">다른 폴더에서 찾기</string>
+    <!-- Verb: look for PDFs again -->
+    <string name="home_refresh">새로고침</string>
+    <!-- %1$s is the name of a folder the user added -->
+    <string name="home_stop_listing">%1$s 목록 표시 중지</string>
+    <string name="home_looking_for_pdfs">PDF 찾는 중…</string>
+    <!-- Heading over files at the top of the phone's storage, in capitals like the folder headings -->
+    <string name="home_internal_storage">내부 저장소</string>
+
+    <!-- Tools tab: categories -->
+    <string name="home_category_all">전체</string>
+    <!-- Category of tools for reading PDFs -->
+    <string name="home_category_read">읽기</string>
+    <!-- Category of tools that make new PDFs -->
+    <string name="home_category_create">만들기</string>
+    <!-- Category of tools that change PDFs -->
+    <string name="home_category_edit">편집</string>
+    <!-- Category of tools that turn PDFs into other files -->
+    <string name="home_category_convert">변환</string>
+
+    <!-- Tools tab: tool names and one line about each -->
+    <string name="home_tool_add_comment">주석 추가</string>
+    <string name="home_about_fill_sign">양식 작성 및 서명</string>
+    <string name="home_about_comment">주석, 강조 표시 및 그리기</string>
+    <string name="home_about_read_aloud">PDF를 음성으로 듣기</string>
+    <string name="home_about_create">이미지와 텍스트를 PDF로 변환</string>
+    <string name="home_about_scan">카메라로 문서 스캔</string>
+    <string name="home_about_combine">여러 파일을 하나의 PDF로 합치기</string>
+    <string name="home_about_organize">페이지 순서 변경, 회전, 삭제 및 삽입</string>
+    <string name="home_about_crop">여백 자르기 또는 페이지 크기 변경</string>
+    <string name="home_about_edit">텍스트 및 이미지 수정</string>
+    <string name="home_about_compress">PDF 파일 크기 줄이기</string>
+    <string name="home_about_export">PDF를 문서, 스프레드시트, 슬라이드 또는 이미지로 저장</string>
+    <string name="home_about_protect">비밀번호로 PDF 보호</string>
+
+    <!-- Search tab -->
+    <string name="home_search_your_files">파일 검색</string>
+    <string name="home_search_empty_body">이 기기에서 PDF를 이름으로 찾습니다.</string>
+    <string name="home_recent_searches">최근 검색어</string>
+    <!-- Accessibility label; %1$s is a past search -->
+    <string name="home_remove_search">%1$s 삭제</string>
+    <plurals name="home_search_results">
+        <item quantity="one">이 기기에서 %d개 결과</item>
+        <item quantity="other">이 기기에서 %d개 결과</item>
+    </plurals>
+    <!-- Search result order -->
+    <string name="home_sort_relevant">관련도순</string>
+    <string name="home_sort_name_az">이름 오름차순</string>
+    <string name="home_sort_name_za">이름 내림차순</string>
+    <string name="home_sort_oldest">오래된 수정일순</string>
+    <string name="home_sort_newest">최근 수정일순</string>
+    <string name="home_no_results">검색 결과 없음</string>
+    <string name="home_no_results_body">철자를 확인하거나 더 짧은 이름으로 검색해 보세요.</string>
+
+    <!-- Settings -->
+    <string name="home_about_app">PdfCraft 정보</string>
+    <string name="home_preferences">환경 설정</string>
+    <string name="home_help_support">도움말 및 지원</string>
+    <string name="home_help">도움말</string>
+    <string name="home_report_problem">문제 신고 또는 기능 요청</string>
+    <string name="home_leaving_title">PdfCraft에서 나가기</string>
+    <string name="home_continue">계속</string>
+    <string name="home_leaving_body">브라우저에서 웹 페이지를 엽니다.</string>
+
+    <!-- Settings: Preferences -->
+    <string name="home_section_notifications">알림</string>
+    <string name="home_no_notifications">PdfCraft는 알림을 보내지 않습니다.</string>
+    <string name="home_section_suggestions">자동 추천</string>
+    <string name="home_offer_suggestions">양식 작성 시 이전에 입력한 단어 추천</string>
+    <string name="home_clear_suggestions">추천 기록 지우기</string>
+    <!-- Section heading and dialog title (also asked the first time a comment is made) -->
+    <string name="home_author_title">주석에 표시할 이름</string>
+    <string name="home_author_hint">탭하여 주석에 표시할 이름 입력</string>
+    <string name="home_section_screen">화면 설정</string>
+    <string name="home_keep_screen_on">화면 켜짐 유지</string>
+    <string name="home_keep_screen_on_body">읽는 동안 터치가 없어도 최대 30분까지 화면을 켜진 상태로 유지합니다.</string>
+    <string name="home_eink_mode">E-ink 모드</string>
+    <string name="home_eink_mode_body">전자종이 화면용 설정: 회색 배경 없는 흑백 화면, 애니메이션 제거, 손가락을 뗀 위치에서 페이지 정지. Android의 \'애니메이션 삭제\' 설정에서도 애니메이션이 꺼집니다.</string>
+    <string name="home_section_keyboard">키보드</string>
+    <string name="home_keyboard_shortcuts">키보드 단축키</string>
+    <!-- N, P, Page Down, Page Up, Ctrl+P, Ctrl, + and − are keys on the keyboard -->
+    <string name="home_keyboard_shortcuts_body">키보드 연결 시: N 또는 Page Down(다음 페이지), P 또는 Page Up(이전 페이지), 방향키(스크롤), Ctrl+P(인쇄), Ctrl과 + 또는 −(확대/축소).</string>
+    <string name="home_section_extra">추가 기능</string>
+    <string name="home_extra_body">PdfCraft의 화면 표시와 동작에 대한 선택적 변경 사항입니다.</string>
+    <string name="home_status_bar_in_documents">문서에서 상태 표시줄 보이기</string>
+    <string name="home_status_bar_in_documents_body">도구 모음과 함께 상태 표시줄을 표시합니다. 탭하여 숨기면 카메라 영역 주변까지 전체 화면으로 페이지를 표시합니다.</string>
+    <string name="home_search_count">검색 결과 수 표시</string>
+    <string name="home_search_count_body">문서 내 찾기에서 현재 몇 번째 결과인지와 전체 개수(예: 12개 중 3)를 표시합니다.</string>
+    <string name="home_two_pages_on_phones">휴대전화에서 두 페이지 보기</string>
+    <string name="home_two_pages_on_phones_body">가로 화면에서 편리하도록 휴대전화의 보기 설정에도 두 페이지 및 두 페이지(표지 포함)를 표시합니다. 태블릿에서는 항상 제공됩니다.</string>
+    <string name="home_properties_in_menu">메뉴에 문서 속성 표시</string>
+    <string name="home_properties_in_menu_body">문서의 ⋮ 메뉴에 문서 속성(파일 이름, 크기 및 위치, 제목, 작성자 등 세부 정보, PDF 버전, 페이지 크기 및 보안)을 추가합니다.</string>
+    <string name="home_scan_folder">스캔 저장 폴더</string>
+    <!-- %1$s: a folder's name, or home_scan_folder_downloads -->
+    <string name="home_scan_folder_body">새 스캔이 %1$s에 저장됩니다.</string>
+    <string name="home_scan_folder_downloads">Download</string>
+    <string name="home_scan_folder_reset">Download에 스캔 저장</string>
+
+    <!-- Settings: About PdfCraft -->
+    <string name="home_section_about">정보</string>
+    <!-- %1$s is the app's version, %2$s the engine's version -->
+    <string name="home_version">버전 %1$s (엔진 %2$s)</string>
+    <string name="home_version_copied">버전이 복사되었습니다</string>
+    <string name="home_section_legal">법적 고지</string>
+    <!-- Also the title of the licences screen -->
+    <string name="home_licences">오픈소스 라이선스</string>
+    <string name="home_source_code">소스 코드</string>
+    <string name="home_engine">PdfCraft 엔진</string>
+    <!-- Keep the licence names (MIT, Apache-2.0) and the trademark notice -->
+    <string name="home_legal_notice">PdfCraft for Android는 PdfCraft의 Rust 엔진을 기반으로 합니다. MIT OR Apache-2.0. PdfCraft는 Adobe와 관련이 없으며, Acrobat은 Adobe Inc.의 상표입니다.</string>
+
+    <!-- Tool screens: Compress PDF -->
+    <string name="tools_compress_action">압축</string>
+    <string name="tools_compression_level">압축 수준:</string>
+    <string name="tools_compress_high">높은 압축률</string>
+    <string name="tools_compress_high_desc">가장 작은 파일, 부드러운 이미지 화질</string>
+    <string name="tools_compress_medium">중간 압축률</string>
+    <string name="tools_compress_medium_desc">파일 크기와 화질의 균형</string>
+    <string name="tools_compress_low">낮은 압축률</string>
+    <string name="tools_compress_low_desc">더 큰 파일, 가장 선명한 이미지</string>
+
+    <!-- Tool screens: Set password -->
+    <string name="tools_about_passwords">비밀번호 안내</string>
+    <string name="tools_protect_intro">이 파일의 보호된 사본이 저장됩니다.</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_new_password">새 비밀번호 *</string>
+    <!-- The * marks a field that must be filled in -->
+    <string name="tools_repeat_password">비밀번호 확인 *</string>
+    <string name="tools_password_rule">공백 없이 문자, 숫자, 기호를 조합하여 6~128자로 입력하세요.</string>
+    <string name="tools_password_mismatch">비밀번호가 일치하지 않습니다.</string>
+    <!-- "Remove password" is the name of a command in the viewer -->
+    <string name="tools_about_passwords_body">사본은 AES-256으로 암호화됩니다. 비밀번호는 복구할 수 없으므로 안전하게 보관하세요. 나중에 비밀번호를 제거하려면 비밀번호로 사본을 연 뒤 \'비밀번호 제거\'를 선택하세요.</string>
+
+    <!-- Tool screens: Export PDF -->
+    <string name="tools_export_action">내보내기</string>
+    <!-- Tab: export as an office document -->
+    <string name="tools_export_document">문서</string>
+    <!-- Tab: export each page as a picture -->
+    <string name="tools_export_image">이미지</string>
+    <string name="tools_export_not_allowed">이 문서의 보안 설정으로 인해 텍스트를 내보낼 수 없습니다. 대신 각 페이지를 이미지로 내보내세요.</string>
+    <!-- File formats: product and format names, usually left as they are -->
+    <string name="tools_format_word">Word (docx)</string>
+    <string name="tools_format_rtf">서식 있는 텍스트 (rtf)</string>
+    <string name="tools_format_excel">Excel (xlsx)</string>
+    <string name="tools_format_powerpoint">PowerPoint (pptx)</string>
+    <string name="tools_format_jpeg">JPEG (jpeg)</string>
+    <string name="tools_format_png">PNG (png)</string>
+
+    <!-- Tool screens: Create PDF -->
+    <string name="tools_create_title">PDF로 만들 파일 선택</string>
+    <string name="tools_browse_files">파일 찾아보기</string>
+    <string name="tools_or_make_new">또는 새로 만들기</string>
+    <string name="tools_scan_document">문서 스캔</string>
+
+    <!-- Tool screens: Combine files -->
+    <!-- Title once two or more files are chosen -->
+    <plurals name="tools_file_count">
+        <item quantity="one">파일 %d개</item>
+        <item quantity="other">파일 %d개</item>
+    </plurals>
+    <string name="tools_add_files">파일 추가</string>
+    <string name="tools_combine_too_many">일부 파일을 제거하세요. 최대 12개까지 합칠 수 있습니다.</string>
+    <string name="tools_drag_to_reorder">드래그하여 순서 변경</string>
+    <!-- Accessibility label; %1$s is the file name -->
+    <string name="tools_remove_file">%1$s 제거</string>
+    <string name="tools_file_removed">파일이 제거되었습니다</string>
+    <string name="tools_combine_as_pdf">PDF로 합치기</string>
+    <string name="tools_combine_name_title">합친 파일 이름 지정</string>
+
+    <!-- Tool screens: Crop pages and the scan's crop -->
+    <string name="tools_all_pages">모든 페이지</string>
+    <string name="tools_current_page">현재 페이지</string>
+    <string name="tools_previous_page">이전 페이지</string>
+    <string name="tools_next_page">다음 페이지</string>
+    <!-- %1$d is the page number -->
+    <string name="tools_page_number">%1$d페이지</string>
+    <!-- Verb: put the crop back to the whole page -->
+    <string name="tools_reset">초기화</string>
+    <!-- Verb (button) and the title of the scan's crop screen -->
+    <string name="tools_crop">자르기</string>
+    <string name="tools_auto_detect">자동 감지</string>
+    <string name="tools_no_crop">자르지 않음</string>
+
+    <!-- Tool screens: Scan -->
+    <!-- %1$d is the page shown, %2$d the number of pages -->
+    <string name="tools_page_of">%1$d / %2$d페이지</string>
+    <string name="tools_save_pdf">PDF 저장</string>
+    <!-- Accessibility label of the new file's name; %1$s is the name -->
+    <string name="tools_scan_name_description">파일 이름: %1$s. 변경</string>
+    <string name="tools_scan_empty">각 페이지의 사진을 촬영하세요</string>
+    <string name="tools_add_page">페이지 추가</string>
+    <!-- Verb: take this page's photo again -->
+    <string name="tools_retake">다시 촬영</string>
+    <!-- Looks a scanned page can have -->
+    <string name="tools_filter_original">원본</string>
+    <string name="tools_filter_auto_colour">자동 색상</string>
+    <string name="tools_filter_grayscale">흑백</string>
+    <string name="tools_filter_whiteboard">화이트보드</string>
+    <string name="tools_filter_light_text">밝은 텍스트</string>
+
+    <!-- App dialogs: the first comment's name prompt -->
+    <!-- Verb: go on without entering a name -->
+    <string name="root_skip">건너뛰기</string>
+    <string name="root_author_prompt_body">각 주석을 누가 작성했는지 표시할 이름을 입력하세요. 나중에 환경 설정에서 변경할 수 있습니다.</string>
+
+    <!-- App dialogs: a file that can't be written back -->
+    <string name="root_read_only_title">읽기 전용 파일</string>
+    <!-- Verb: throw the changes away -->
+    <string name="root_discard">버리기</string>
+    <!-- %1$s is the file name -->
+    <string name="root_read_only_body">%1$s에 대한 변경 사항을 현재 위치에 저장할 수 없습니다. 변경 사항을 유지하려면 사본을 저장하세요.</string>
+
+    <!-- App dialogs: a link in a document -->
+    <string name="root_open_link_title">웹 페이지 열기</string>
+    <!-- %1$s is the web site's address -->
+    <string name="root_open_link_body">%1$s 페이지를 여시겠습니까?</string>
+
+    <!-- App dialogs: bookmarks and Reading Mode -->
+    <string name="root_delete_bookmarks_title">모든 책갈피를 삭제할까요?</string>
+    <string name="root_delete_all">모두 삭제</string>
+    <string name="root_delete_bookmarks_body">이 문서의 모든 책갈피가 삭제됩니다.</string>
+    <string name="root_reading_mode_title">읽기 모드</string>
+    <!-- "Continuous", "Single page" and "View settings" are names shown in the viewer -->
+    <string name="root_reading_mode_body">도구는 페이지 자체에서 작동합니다. 이 도구를 사용하려면 보기 설정에서 연속 보기 또는 한 페이지를 선택하세요.</string>
+
+    <!-- App dialogs: a password-protected file -->
+    <string name="root_enter_password">비밀번호 입력</string>
+    <!-- %1$s is the file name (shown in italics) -->
+    <string name="root_password_body">%1$s 파일이 보호되어 있습니다. 문서를 열려면 비밀번호를 입력하세요.</string>
+
+    <!-- Open-source licences: the parts that are not names -->
+    <string name="root_licence_pdfcraft">PdfCraft (엔진 및 앱)</string>
+    <string name="root_licence_pdfcraft_terms">MIT OR Apache-2.0, by storytold and contributors</string>
+    <string name="root_licence_lucide">Lucide 아이콘</string>
+    <string name="root_licence_inter">Inter 서체</string>
+    <string name="root_licence_dancing_script">Dancing Script 서체 (입력된 서명)</string>
+    <string name="root_licence_foxit">Foxit 글꼴 (표준 글꼴이 포함되지 않은 PDF용)</string>
+    <string name="root_licence_cmaps">Adobe CMap 리소스 (한국어, 중국어, 일본어 PDF 읽기용)</string>
+    <string name="root_licence_ocrs">텍스트 인식 모델 (ocrs)</string>
+    <string name="root_licence_ocrs_terms">CC-BY-SA-4.0, Robert Knight; HierText 기반 학습</string>
+    <string name="root_licence_rust">hayro, lopdf, boa 및 엔진의 기타 Rust 의존성</string>
+    <string name="root_licence_rust_terms">MIT, Apache-2.0 및 호환 라이선스; 소스 코드의 NOTICE 참조</string>
+
+    <!-- Shared controls -->
+    <!-- Accessibility label of the area behind a bottom sheet -->
+    <string name="ui_close_sheet">시트 닫기</string>
+    <string name="ui_show_password">비밀번호 표시</string>
+    <string name="ui_hide_password">비밀번호 숨기기</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer: bars, page overlays, Read aloud, voice comments, Organize pages -->
+    <!-- ================================================================== -->
+    <!-- Viewer: the bottom quick toolbar's shortcut chips -->
+    <string name="viewer_star_file">이 파일에 별표 표시</string>
+    <string name="viewer_unstar_file">이 파일의 별표 해제</string>
+
+    <!-- Viewer: the top bar and its Undo menu -->
+    <!-- Translator note: what Undo and Redo would take back while drawing; shown after "Undo" / "Redo" (viewer_undo_named). -->
+    <string name="viewer_undo_drawing">그리기</string>
+    <!-- Translator note: accessibility label of the Undo button that opens a small Undo / Redo menu. -->
+    <string name="viewer_undo_or_redo">실행 취소 또는 다시 실행</string>
+    <!-- Translator note: %1$s is what would be undone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_undo_named">%1$s 실행 취소</string>
+    <!-- Translator note: %1$s is what would be redone, for example "Drawing" or the name of an edit. -->
+    <string name="viewer_redo_named">%1$s 다시 실행</string>
+    <string name="viewer_find_in_document">문서에서 찾기</string>
+
+    <!-- Viewer: Find in the top bar -->
+    <!-- Translator note: accessibility label of the arrow that closes Find. -->
+    <string name="viewer_collapse">접기</string>
+    <!-- Translator note: go to the previous search result. -->
+    <string name="viewer_find_previous">이전</string>
+    <!-- Translator note: go to the next search result. -->
+    <string name="viewer_find_next">다음</string>
+
+    <!-- Viewer: the quick toolbar's handle and the tool sub-toolbars -->
+    <string name="viewer_show_shortcuts">바로가기 표시</string>
+    <string name="viewer_hide_shortcuts">바로가기 숨기기</string>
+    <!-- Translator note: accessibility label of the button that picks a tool's colour. -->
+    <string name="viewer_colour">색상</string>
+
+    <!-- Viewer: the hint a tool shows when it starts -->
+    <string name="viewer_hint_highlight">강조 표시할 텍스트를 드래그하세요</string>
+    <string name="viewer_hint_underline">밑줄을 그을 텍스트를 드래그하세요</string>
+    <string name="viewer_hint_strikethrough">취소선을 그을 텍스트를 드래그하세요</string>
+    <string name="viewer_hint_draw">한 손가락으로 그리고, 두 손가락으로 스크롤하세요</string>
+    <string name="viewer_hint_comment">주석을 추가할 위치를 탭하세요</string>
+    <string name="viewer_hint_text">텍스트를 추가하려면 탭하세요</string>
+    <string name="viewer_hint_fill_sign">텍스트를 채울 위치를 탭하세요</string>
+
+    <!-- Viewer: Add image sheet -->
+    <string name="viewer_add_image">이미지 추가</string>
+    <string name="viewer_image_from_photos">사진에서 선택</string>
+    <string name="viewer_image_from_camera">카메라로 촬영</string>
+
+    <!-- Viewer: the green banner a finished job leaves -->
+    <!-- Translator note: accessibility label of the X that closes the banner. -->
+    <string name="viewer_close">닫기</string>
+
+    <!-- Viewer: the scrubber and Go to page -->
+    <!-- Translator note: %1$d is the current page number, %2$d the number of pages. -->
+    <string name="viewer_page_of">%1$d / %2$d페이지</string>
+    <!-- Under the page number in the box shown while the scrubber is dragged: "of 42" -->
+    <string name="viewer_scrub_of">/ %1$d</string>
+    <string name="viewer_go_to_page">페이지로 이동</string>
+    <!-- Translator note: the range of page numbers that can be entered; %1$d is the last page. -->
+    <string name="viewer_go_to_page_range">1 - %1$d</string>
+    <string name="viewer_enter_page_number">페이지 번호 입력</string>
+    <!-- Translator note: link back to the page the last jump came from; %1$d is its number. -->
+    <string name="viewer_back_to_page">%1$d페이지로 돌아가기</string>
+
+    <!-- Viewer: the menu by selected text -->
+    <string name="viewer_add_comment">주석 추가</string>
+    <string name="viewer_strikethrough">취소선</string>
+    <string name="viewer_edit_text">텍스트 편집</string>
+    <string name="viewer_zoom_in">확대</string>
+    <string name="viewer_zoom_out">축소</string>
+    <string name="viewer_search_count">%1$d / %2$d</string>
+    <string name="viewer_read_from_here">여기부터 읽기</string>
+    <string name="viewer_copy_text">텍스트 복사</string>
+    <!-- Translator note: accessibility labels of the two handles at the ends of selected text. -->
+    <string name="viewer_selection_start">선택 시작</string>
+    <string name="viewer_selection_end">선택 끝</string>
+
+    <!-- Viewer: typing a note, a reply or free text -->
+    <string name="viewer_write_note">메모 작성</string>
+    <string name="viewer_write_reply">답글 작성</string>
+    <!-- Translator note: placeholder in the box where text is typed onto the page. -->
+    <string name="viewer_add_text">텍스트 추가</string>
+
+    <!-- Viewer: Reading Mode -->
+    <string name="viewer_reading_hint">두 손가락으로 벌리거나 두 번 탭하여 텍스트를 크게 보세요.</string>
+    <string name="viewer_reading_no_text">이 페이지에는 재배치할 텍스트가 없습니다.</string>
+
+    <!-- Read Aloud: the player -->
+    <string name="read_aloud_no_voice">소리내어 읽기를 사용하려면 이 기기에 텍스트 음성 변환(TTS) 음성이 필요합니다.</string>
+    <string name="read_aloud_open_player">플레이어 열기</string>
+    <string name="read_aloud_close_player">플레이어 닫기</string>
+    <string name="read_aloud_read_again">다시 읽기</string>
+    <string name="read_aloud_back_15">15초 뒤로</string>
+    <string name="read_aloud_forward_15">15초 앞으로</string>
+    <!-- Translator note: opens the choice of the language the voice reads in. -->
+    <string name="read_aloud_voice">음성</string>
+    <string name="read_aloud_choose_language">언어 선택</string>
+    <string name="read_aloud_voice_settings">음성 설정</string>
+
+    <!-- Voice comments: recording -->
+    <string name="voice_record_comment">음성 주석 녹음</string>
+    <string name="voice_mic_failed">마이크를 시작할 수 없습니다. 다른 앱이 사용 중일 수 있습니다.</string>
+    <string name="voice_nothing_recorded">녹음된 내용이 없습니다.</string>
+    <string name="voice_limit_warning">녹음은 최대 30분까지 가능합니다.</string>
+    <string name="voice_recording">녹음 중…</string>
+    <string name="voice_playing">재생 중…</string>
+    <string name="voice_listen_first">게시하기 전에 녹음을 먼저 들어보세요</string>
+    <string name="voice_stop_recording">녹음 중지</string>
+    <string name="voice_record_again">다시 녹음</string>
+
+    <!-- Voice comments: playing one back in its panel -->
+    <string name="voice_cannot_play">이 녹음을 재생할 수 없습니다.</string>
+    <string name="voice_play_audio">오디오 재생</string>
+    <!-- Translator note: the type of a comment as comment lists name it. -->
+    <string name="voice_comment_kind">음성 주석</string>
+
+    <!-- Voice comments: the microphone was refused before -->
+    <string name="voice_mic_title">마이크를 사용할까요?</string>
+    <string name="voice_mic_rationale">음성 주석을 녹음하려면 마이크 권한이 필요합니다. 앱 설정에서 허용할 수 있습니다.</string>
+    <string name="voice_open_settings">설정 열기</string>
+    <string name="voice_not_now">나중에</string>
+
+    <!-- Pages: the grid of pages and organizing -->
+    <string name="pages_title">페이지</string>
+    <string name="pages_select">페이지 선택</string>
+    <!-- Translator note: the title while organizing; %1$d is how many pages are ticked. -->
+    <plurals name="pages_selected_count">
+        <item quantity="one">%1$d개 선택됨</item>
+        <item quantity="other">%1$d개 선택됨</item>
+    </plurals>
+    <!-- Translator note: accessibility label of a page's thumbnail; %1$d is its number. -->
+    <string name="pages_page">%1$d페이지</string>
+    <string name="pages_insert_page">페이지 삽입</string>
+    <string name="pages_extract">추출</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the left. Keep it short. -->
+    <string name="pages_rotate_left">왼쪽</string>
+    <!-- Translator note: rotate the selected pages a quarter turn to the right. Keep it short. -->
+    <string name="pages_rotate_right">오른쪽</string>
+
+    <!-- Pages: Insert sheet (where the new pages go, and what they are) -->
+    <string name="pages_insert">삽입</string>
+    <string name="pages_at_start">맨 앞에</string>
+    <string name="pages_at_end">맨 뒤에</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_after_page">%1$d페이지 뒤</string>
+    <!-- Translator note: %1$d is a page number. -->
+    <string name="pages_before_page">%1$d페이지 앞</string>
+    <string name="pages_blank_page">빈 페이지</string>
+    <string name="pages_from_file">다른 파일에서</string>
+    <string name="pages_from_scan">스캔에서</string>
+
+    <!-- ================================================================== -->
+    <!-- The viewer's sheets: More, comments, lists, page menu, digital signatures -->
+    <!-- ================================================================== -->
+    <!-- Digital signatures: placing the signature box on a page -->
+    <string name="sign_place_hint">서명이 들어갈 위치에 상자를 드래그하세요</string>
+
+    <!-- Digital signatures: the Sign with a digital ID screen -->
+    <string name="sign_section_id">디지털 ID</string>
+    <!-- Translator note: .p12 and .pfx are file extensions; keep them as they are -->
+    <string name="sign_no_id">아직 디지털 ID가 없습니다. 제공받은 .p12 또는 .pfx 파일을 추가하거나 직접 만드세요.</string>
+    <string name="sign_add_id_file">디지털 ID 파일 추가</string>
+    <!-- Translator note: both a button and the title of the screen it opens -->
+    <string name="sign_create_id">디지털 ID 만들기</string>
+    <string name="sign_section_appearance">모양</string>
+    <!-- Translator note: how the signature looks: only the signer's name and the date -->
+    <string name="sign_look_name">이름만 표시</string>
+    <!-- Translator note: how the signature looks: the signer's name typed in a script font -->
+    <string name="sign_look_typed">입력한 이름</string>
+    <!-- Translator note: how the signature looks: the signature the reader drew in Fill & Sign -->
+    <string name="sign_look_drawn">내 서명</string>
+    <string name="sign_look_name_about">상자 안에 이름과 날짜가 표시됩니다.</string>
+    <string name="sign_look_typed_about">필기체 이름 옆에 이름과 날짜가 함께 표시됩니다.</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_about">저장된 채우기 및 서명과 함께 이름 및 날짜가 옆에 표시됩니다.</string>
+    <!-- Translator note: Fill & Sign is the name of a tool in the app -->
+    <string name="sign_look_drawn_missing">먼저 채우기 및 서명에서 서명을 만드세요.</string>
+    <string name="sign_section_reason">사유 (선택 사항)</string>
+    <string name="sign_reason_hint">예: 이 문서를 승인합니다</string>
+    <string name="sign_section_location">위치 (선택 사항)</string>
+    <string name="sign_location_hint">도시 또는 장소</string>
+    <!-- Translator note: %1$s is the name on the digital ID -->
+    <string name="sign_section_password">%1$s 비밀번호</string>
+    <!-- Translator note: the hint in the password field, and the title of the dialog asking for the password of a digital ID file being added -->
+    <string name="sign_id_password">디지털 ID 비밀번호</string>
+    <string name="sign_saves_note">서명하면 문서가 저장됩니다. 문서를 여는 누구나 그 이후 변경되지 않았는지 확인할 수 있으며, 서명 후 변경된 내용은 서명과 함께 목록에 표시됩니다.</string>
+
+    <!-- Digital signatures: a digital ID in the list -->
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_expired">이 디지털 ID는 %1$s에 만료되었습니다.</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_not_yet_valid">이 디지털 ID는 %1$s부터 유효합니다.</string>
+    <string name="sign_id_self_signed">자체 서명</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_id_issued_by">발급자: %1$s</string>
+    <!-- Translator note: %1$s is a date -->
+    <string name="sign_id_valid_until">유효 기간: %1$s까지</string>
+    <!-- Translator note: accessibility label of the delete button. %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_description">%1$s의 디지털 ID 제거</string>
+    <string name="sign_remove_id_title">디지털 ID를 제거할까요?</string>
+    <string name="sign_remove">제거</string>
+    <!-- Translator note: %1$s is the person's name on the digital ID -->
+    <string name="sign_remove_id_message">%1$s의 디지털 ID가 PdfCraft에서 제거됩니다. 이미 이 ID로 서명된 문서의 서명은 유지됩니다.</string>
+
+    <!-- Digital signatures: the password of a digital ID file being added -->
+    <string name="sign_add">추가</string>
+    <!-- Translator note: %1$s is the file's name -->
+    <string name="sign_id_password_prompt">%1$s을(를) 보호하는 비밀번호를 입력하세요.</string>
+
+    <!-- Digital signatures: the Create a digital ID screen -->
+    <string name="sign_create_about">여기서 만든 디지털 ID는 자체 서명입니다. 이 ID로 서명한 문서는 서명 이후의 변경 여부를 보여 주지만, 다른 기관이 본인임을 보증하지는 않습니다. 보증이 필요하면 기관이나 인증 기관에서 발급한 ID 파일을 사용하세요.</string>
+    <string name="sign_section_name">이름</string>
+    <string name="sign_section_email">이메일 (선택 사항)</string>
+    <!-- Translator note: an example email address shown in the empty field -->
+    <string name="sign_email_hint">name@example.com</string>
+    <string name="sign_section_organisation">조직 (선택 사항)</string>
+    <string name="sign_organisation_hint">회사 또는 조직</string>
+    <string name="sign_password_hint">8자 이상</string>
+    <string name="sign_password_again">비밀번호 재입력</string>
+    <string name="sign_password_short">비밀번호는 8자 이상이어야 합니다.</string>
+    <string name="sign_password_mismatch">비밀번호가 일치하지 않습니다.</string>
+    <string name="sign_password_note">PdfCraft는 비밀번호를 저장하지 않으며 복구할 수 없습니다. 서명할 때마다 입력해야 합니다.</string>
+
+    <!-- Digital signatures: tapping an empty signature field -->
+    <string name="sign_add_your_signature">서명 추가</string>
+
+    <!-- Digital signatures: the Signatures sheet -->
+    <string name="sign_signatures">서명</string>
+    <string name="sign_none">이 문서에는 서명이 없습니다.</string>
+    <string name="sign_unknown_signer">알 수 없는 서명자</string>
+    <string name="sign_empty_field">빈 서명 필드</string>
+    <!-- Translator note: a certifying signature, one that says which changes the document still allows -->
+    <string name="sign_certified">인증됨</string>
+    <string name="sign_add_signature">디지털 서명 추가</string>
+    <string name="sign_status_unsigned">아직 서명되지 않음</string>
+    <string name="sign_status_valid">유효함</string>
+    <string name="sign_status_invalid">유효하지 않음</string>
+    <!-- Translator note: the signature is intact, but the signer isn't among the trusted ones -->
+    <string name="sign_status_unknown">서명자 확인 안 됨</string>
+
+    <!-- Digital signatures: a signature's details -->
+    <!-- Translator note: %1$s is the reason the signer gave -->
+    <string name="sign_detail_reason">사유: %1$s</string>
+    <!-- Translator note: %1$s is the place the signer gave -->
+    <string name="sign_detail_location">위치: %1$s</string>
+    <string name="sign_detail_cert_self_signed">인증서: 자체 서명</string>
+    <!-- Translator note: %1$s is the name of whoever issued the certificate -->
+    <string name="sign_detail_cert_issued_by">인증서: %1$s 발급</string>
+    <!-- Translator note: %1$s is the date the certificate stops being valid -->
+    <string name="sign_detail_valid_until">유효 기간: %1$s까지</string>
+    <string name="sign_detail_certified_no_changes">인증됨: 변경 허용 안 함</string>
+    <string name="sign_detail_certified_forms">인증됨: 양식 작성 허용</string>
+    <string name="sign_detail_certified_comments">인증됨: 양식 작성 및 주석 허용</string>
+    <string name="sign_detail_changes_none">서명 이후 변경: 없음</string>
+    <string name="sign_detail_changes_allowed">서명 이후 변경: 허용된 변경 사항 있음</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_allowed_list">서명 이후 변경: 허용된 변경 사항 (%1$s)</string>
+    <string name="sign_detail_changes_disallowed">서명 이후 변경: 허용되지 않은 변경 사항 있음</string>
+    <!-- Translator note: %1$s lists the changes, as the PDF engine describes them -->
+    <string name="sign_detail_changes_disallowed_list">서명 이후 변경: 허용되지 않은 변경 사항 (%1$s)</string>
+    <string name="sign_field_unsigned">아직 이 필드에 서명한 사람이 없습니다.</string>
+    <!-- Translator note: a button that shows the signature on its page -->
+    <string name="sign_go_to">해당 위치로 이동</string>
+    <string name="sign_stop_trusting">신뢰 중지</string>
+    <string name="sign_trust">이 서명자 신뢰</string>
+
+    <!-- Viewer sheets: More -->
+    <string name="sheet_stored_on_device">이 기기에 저장됨</string>
+    <!-- Translator note: the file can't be changed -->
+    <string name="sheet_read_only">읽기 전용</string>
+    <string name="sheet_print">인쇄</string>
+    <string name="sheet_add_star">별표 추가</string>
+    <string name="sheet_remove_star">별표 제거</string>
+    <string name="sheet_view_settings">보기 설정</string>
+    <string name="sheet_pages">페이지</string>
+    <string name="sheet_attachments">첨부 파일</string>
+    <string name="sheet_bookmarks_contents">책갈피 및 목차</string>
+    <string name="sheet_comment_list">주석 목록</string>
+    <string name="sheet_add_bookmark">책갈피 추가</string>
+    <string name="sheet_remove_bookmark">책갈피 제거</string>
+    <string name="sheet_export_as">다른 형식으로 내보내기...</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_undo_action">%1$s 실행 취소</string>
+    <!-- Translator note: %1$s names the change, as the PDF engine describes it -->
+    <string name="sheet_redo_action">%1$s 다시 실행</string>
+
+    <!-- Viewer sheets: View settings -->
+    <string name="sheet_continuous">연속 보기</string>
+    <string name="sheet_single_page">한 페이지</string>
+    <string name="sheet_two_pages">두 페이지</string>
+    <string name="sheet_two_pages_cover">두 페이지(표지 포함)</string>
+    <string name="sheet_properties">문서 속성</string>
+    <string name="props_section_file">파일</string>
+    <string name="props_section_description">설명</string>
+    <string name="props_section_advanced">고급</string>
+    <string name="props_section_security">보안</string>
+    <string name="props_section_custom">사용자 지정</string>
+    <string name="props_name">이름</string>
+    <string name="props_size">크기</string>
+    <string name="props_location">위치</string>
+    <string name="props_modified">수정일</string>
+    <string name="props_title">제목</string>
+    <string name="props_author">작성자</string>
+    <string name="props_subject">주제</string>
+    <string name="props_keywords">키워드</string>
+    <string name="props_creator">응용 프로그램</string>
+    <string name="props_producer">PDF 변환 프로그램</string>
+    <string name="props_pdf_created">PDF 생성일</string>
+    <string name="props_pdf_modified">PDF 수정일</string>
+    <string name="props_version">PDF 버전</string>
+    <string name="props_pages">페이지 수</string>
+    <string name="props_page_size">페이지 크기</string>
+    <!-- %1$s: a page size, such as 210 × 297 mm -->
+    <string name="props_page_size_mixed">%1$s (페이지마다 크기 다름)</string>
+    <string name="props_tagged">태그가 지정된 PDF</string>
+    <string name="props_password">비밀번호 보호</string>
+    <string name="props_printing">인쇄</string>
+    <string name="props_copying">텍스트 및 이미지 복사</string>
+    <string name="props_commenting">주석 달기</string>
+    <string name="props_form_filling">양식 작성</string>
+    <string name="props_assembly">페이지 구성</string>
+    <string name="props_yes">예</string>
+    <string name="props_no">아니요</string>
+    <string name="props_allowed">허용됨</string>
+    <string name="props_not_allowed">허용되지 않음</string>
+    <string name="sheet_reading_mode">읽기 모드</string>
+    <string name="sheet_night_mode">야간 모드</string>
+
+    <!-- Viewer sheets: Bookmarks & Table of Contents -->
+    <!-- Translator note: the tab with the document's table of contents -->
+    <string name="sheet_tab_contents">목차</string>
+    <!-- Translator note: the tab with the reader's own bookmarks -->
+    <string name="sheet_tab_bookmarks">책갈피</string>
+    <string name="sheet_no_contents">이 문서에는 목차가 없습니다.</string>
+    <string name="sheet_up_level">상위 수준으로</string>
+    <!-- Translator note: accessibility label. %1$s is the title of an entry in the table of contents -->
+    <string name="sheet_expand_entry">%1$s 펼치기</string>
+    <string name="sheet_bookmarks_empty">추가한 책갈피가 여기에 표시됩니다.</string>
+    <string name="sheet_add_a_bookmark">책갈피 추가</string>
+    <string name="sheet_bookmark_name_invalid">해당 이름은 사용할 수 없습니다.</string>
+    <!-- Translator note: %1$s is the bookmark's name -->
+    <string name="sheet_bookmark_removed">%1$s 책갈피 제거됨</string>
+    <string name="sheet_delete_all">모두 삭제</string>
+    <!-- Translator note: %1$d is a page number -->
+    <string name="sheet_page">%1$d페이지</string>
+
+    <!-- Viewer sheets: More tools -->
+    <string name="sheet_customize_toolbar">도구 모음 사용자 지정</string>
+
+    <!-- Viewer sheets: file sizes -->
+    <plurals name="sheet_size_bytes">
+        <item quantity="one">%1$d바이트</item>
+        <item quantity="other">%1$d바이트</item>
+    </plurals>
+    <!-- Translator note: %1$.1f is a number with one decimal; KB is kilobytes -->
+    <string name="sheet_size_kb">%1$.1f KB</string>
+    <!-- Translator note: %1$.1f is a number with one decimal; MB is megabytes -->
+    <string name="sheet_size_mb">%1$.1f MB</string>
+
+    <!-- Comment List -->
+    <string name="comments_title">주석</string>
+    <string name="comments_none">주석 없음</string>
+    <!-- Translator note: replies aren't counted; a thread is a comment with its replies -->
+    <plurals name="comments_threads">
+        <item quantity="one">주석 스레드 %1$d개</item>
+        <item quantity="other">주석 스레드 %1$d개</item>
+    </plurals>
+    <!-- Translator note: accessibility labels of a page's fold button -->
+    <string name="comments_expand">펼치기</string>
+    <string name="comments_collapse">접기</string>
+    <string name="comments_copy_text">텍스트 복사</string>
+    <string name="comments_edit">주석 편집</string>
+    <!-- Translator note: adds text to a comment that has none -->
+    <string name="comments_add">주석 추가</string>
+    <!-- Translator note: the author shown for a comment without one -->
+    <string name="comments_guest">게스트</string>
+    <string name="comments_options">주석 옵션</string>
+    <!-- Translator note: a button under a comment thread -->
+    <string name="comments_reply">답글</string>
+    <!-- Translator note: the hint in the empty reply box -->
+    <string name="comments_reply_hint">답글</string>
+    <!-- Translator note: accessibility label of the commenter's picture -->
+    <string name="comments_avatar">아바타</string>
+    <string name="comments_empty_title">시작하기</string>
+    <string name="comments_empty_body">주석 도구로 추가한 주석이 여기에 표시됩니다.</string>
+
+    <!-- Comment List: what a comment did, in italics under its author -->
+    <string name="comments_action_highlighted">강조 표시함</string>
+    <string name="comments_action_underlined">밑줄 그음</string>
+    <string name="comments_action_struck_out">텍스트에 취소선 그음</string>
+    <string name="comments_action_freehand">자유 그리기</string>
+    <string name="comments_action_arrow">화살표 그림</string>
+    <string name="comments_action_line">선 그림</string>
+    <string name="comments_action_rectangle">사각형 그림</string>
+    <string name="comments_action_oval">타원 그림</string>
+    <string name="comments_action_cloud">구름 모양 그림</string>
+    <string name="comments_action_polygon">다각형 그림</string>
+    <string name="comments_action_joined_lines">연결선 그림</string>
+    <string name="comments_action_stamp">페이지에 스탬프 찍음</string>
+    <string name="comments_action_note">메모 추가함</string>
+    <string name="comments_action_callout">설명선 추가함</string>
+    <string name="comments_action_text_box">텍스트 상자 추가함</string>
+    <string name="comments_action_replacement">대체 텍스트 제안함</string>
+    <string name="comments_action_insertion">삽입 텍스트 제안함</string>
+    <string name="comments_action_voice">음성 메모 녹음함</string>
+    <string name="comments_action_other">주석 달음</string>
+
+    <!-- Comment panel -->
+    <string name="comments_previous">이전 주석</string>
+    <string name="comments_next">다음 주석</string>
+    <!-- Translator note: which comment thread is shown: %1$d is its number, %2$d how many there are -->
+    <string name="comments_position">%1$d / %2$d</string>
+    <string name="comments_opacity">불투명도</string>
+    <string name="comments_line_thickness">선 굵기</string>
+
+    <!-- Comment panel: moving a selected comment (accessibility labels) -->
+    <string name="comments_move">주석 이동</string>
+    <string name="comments_resize">주석 크기 조절</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Translator note: the list style with no bullets or numbers -->
+    <string name="lists_none">없음</string>
+
+    <!-- Page menu (long press on a page) -->
+    <string name="page_menu_add_comment">주석 추가</string>
+    <string name="page_menu_add_text">텍스트 추가</string>
+    <string name="page_menu_add_image">이미지 추가</string>
+
+    <!-- ================================================================== -->
+    <!-- Editing tools: Edit PDF, Fill &amp; Sign, comment tools, the quick toolbar, forms -->
+    <!-- ================================================================== -->
+    <!-- Bottom toolbar: short tool names under the icons (keep them short; two lines at most) -->
+    <!-- Note: the Set password tool's short name on the toolbar -->
+    <string name="toolbar_label_password">비밀번호</string>
+    <string name="toolbar_label_combine">합치기</string>
+    <string name="toolbar_label_compress">압축</string>
+    <string name="toolbar_label_organize">구성</string>
+    <string name="toolbar_label_crop">자르기</string>
+    <!-- Note: the Recognize text tool's short name on the toolbar -->
+    <string name="toolbar_label_recognize">텍스트 인식</string>
+    <!-- Note: the tool that types text onto the page, as named on the toolbar -->
+    <string name="toolbar_label_add_text">텍스트 추가</string>
+    <!-- Note: the same tool's name in More tools, and its one sub-tool (text typed onto the page) -->
+    <string name="toolbar_tool_text">텍스트</string>
+
+    <!-- Customize toolbar: moving tools between the bottom toolbar and More tools -->
+    <string name="toolbar_customize">도구 모음 사용자 지정</string>
+    <string name="toolbar_save">도구 모음 저장</string>
+    <!-- Note: %1$d is how many tools fit on the toolbar (6 to 8) -->
+    <plurals name="toolbar_customize_hint">
+        <item quantity="one">도구 모음과 도구 더보기 사이에서 도구를 드래그하세요. 도구 모음에 %1$d개를 넣을 수 있습니다.</item>
+        <item quantity="other">도구 모음과 도구 더보기 사이에서 도구를 드래그하세요. 도구 모음에 %1$d개를 넣을 수 있습니다.</item>
+    </plurals>
+    <!-- Note: heading over the tools that are on the bottom toolbar -->
+    <string name="toolbar_section_toolbar">도구 모음</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+    <string name="toolbar_tool_on_bar">%1$s, 도구 모음에 있음</string>
+    <!-- Note: spoken for a tool tile; %1$s is the tool's name -->
+    <string name="toolbar_tool_in_more_tools">%1$s, 도구 더보기에 있음</string>
+
+    <!-- Highlight tool: marking text -->
+    <string name="toolbar_strikethrough">취소선</string>
+    <!-- Note: "More tools" and "Recognize text" are the names of the menu and the tool -->
+    <string name="toolbar_no_text_to_mark">이 페이지에 표시할 텍스트가 없습니다. 먼저 텍스트를 인식하세요(도구 더보기 ▸ 텍스트 인식).</string>
+
+    <!-- Draw tool -->
+    <string name="toolbar_draw_freeform">자유롭게 그리기</string>
+    <string name="toolbar_eraser">지우개</string>
+    <string name="toolbar_line_thickness">선 굵기</string>
+    <!-- Note: a setting that turns hand-drawn strokes into clean lines, boxes, ovals and polygons -->
+    <string name="toolbar_snap_to_shape">도형 자동 맞춤</string>
+    <string name="toolbar_snap_on">도형 자동 맞춤 켜짐</string>
+    <string name="toolbar_snap_off">도형 자동 맞춤 꺼짐</string>
+    <!-- Note: spoken for each of the seven line widths; %1$d is 1 (thinnest) to 7 -->
+    <string name="toolbar_stroke_width">선 두께 %1$d</string>
+
+    <!-- Comment tool -->
+    <string name="toolbar_text_comment">텍스트 주석</string>
+    <string name="toolbar_voice_comment">음성 주석</string>
+
+    <!-- Text tool -->
+    <string name="toolbar_text_size">텍스트 크기</string>
+    <!-- Note: a text size in points; %1$d is the number -->
+    <string name="toolbar_text_size_pt">%1$d pt</string>
+
+    <!-- Colour picker of the comment tools -->
+    <string name="toolbar_color_highlight">강조 표시 색상</string>
+    <string name="toolbar_color_underline">밑줄 색상</string>
+    <string name="toolbar_color_strikethrough">취소선 색상</string>
+    <string name="toolbar_color_drawing">그리기 색상</string>
+    <string name="toolbar_color_text">텍스트 색상</string>
+    <string name="toolbar_color_comment">주석 색상</string>
+    <string name="toolbar_opacity">불투명도</string>
+    <!-- Note: spoken for the opacity slider; %1$d is a percentage from 25 to 100 -->
+    <string name="toolbar_opacity_percent">불투명도 %1$d%%</string>
+
+    <!-- Colour names, spoken for the colour swatches -->
+    <string name="prefs_color_blue">파랑</string>
+    <string name="prefs_color_green">초록</string>
+    <string name="prefs_color_yellow">노랑</string>
+    <string name="prefs_color_orange">주황</string>
+    <string name="prefs_color_red">빨강</string>
+    <string name="prefs_color_purple">보라</string>
+    <string name="prefs_color_light_blue">연한 파랑</string>
+    <string name="prefs_color_light_green">연한 초록</string>
+    <string name="prefs_color_light_yellow">연한 노랑</string>
+    <string name="prefs_color_light_orange">연한 주황</string>
+    <string name="prefs_color_pink">분홍</string>
+    <string name="prefs_color_light_purple">연한 보라</string>
+    <string name="prefs_color_white">흰색</string>
+    <string name="prefs_color_pale_grey">아주 연한 회색</string>
+    <string name="prefs_color_light_grey">연한 회색</string>
+    <string name="prefs_color_medium_grey">중간 회색</string>
+    <string name="prefs_color_dark_grey">진한 회색</string>
+    <string name="prefs_color_black">검정</string>
+    <string name="prefs_color_cyan">청록</string>
+
+    <!-- Edit PDF: the bottom bar with nothing selected -->
+    <string name="edit_add_text">텍스트 추가</string>
+    <string name="edit_add_image">이미지 추가</string>
+    <string name="edit_tap_for_text">텍스트를 넣을 페이지 위치를 탭하세요</string>
+    <string name="edit_tap_for_image">이미지를 넣을 페이지 위치를 탭하세요</string>
+
+    <!-- Edit PDF: formatting a paragraph -->
+    <string name="edit_bold">굵게</string>
+    <string name="edit_italic">기울임꼴</string>
+    <!-- Note: the underline text style, not the Underline comment tool -->
+    <string name="edit_underline">밑줄</string>
+    <string name="edit_text_size">텍스트 크기</string>
+    <!-- Note: %1$d is a text size in points -->
+    <string name="edit_text_size_pt">텍스트 크기: %1$d pt</string>
+    <string name="edit_font">글꼴</string>
+    <string name="edit_colour">색상</string>
+    <string name="edit_align_text">텍스트 정렬</string>
+    <!-- Note: bulleted and numbered lists -->
+    <string name="edit_list">목록</string>
+
+    <!-- Edit PDF: fonts (generic kinds of typeface, not font names) -->
+    <!-- Note: the paragraph's own font, as it was in the PDF -->
+    <string name="edit_font_original">원본 글꼴</string>
+    <string name="edit_font_sans">고딕체 (Sans serif)</string>
+    <string name="edit_font_serif">명조체 (Serif)</string>
+    <string name="edit_font_mono">고정폭 (Monospace)</string>
+
+    <!-- Edit PDF: list styles -->
+    <!-- Note: spoken for the list style buttons; "None" is no list (plain paragraphs) -->
+    <string name="edit_list_desc_none">목록 없음</string>
+    <string name="edit_list_desc_bullet">글머리 기호 목록</string>
+    <string name="edit_list_desc_dash">대시 목록</string>
+    <string name="edit_list_desc_number">번호 매기기 목록</string>
+    <!-- Note: a list numbered a., b., c. -->
+    <string name="edit_list_desc_lower">소문자 목록</string>
+    <!-- Note: a list numbered A., B., C. -->
+    <string name="edit_list_desc_upper">대문자 목록</string>
+    <!-- Note: a list numbered i., ii., iii. -->
+    <string name="edit_list_desc_roman">로마 숫자 목록</string>
+
+    <!-- Edit PDF: text alignment -->
+    <string name="edit_align_left">왼쪽 정렬</string>
+    <string name="edit_align_right">오른쪽 정렬</string>
+    <string name="edit_align_center">가운데 정렬</string>
+    <string name="edit_align_justify">양쪽 맞춤</string>
+
+    <!-- Edit PDF: the menu over a selected paragraph or picture -->
+    <string name="edit_edit_text">텍스트 편집</string>
+    <string name="edit_select_all">모두 선택</string>
+    <!-- Note: spoken for the box where a paragraph's text is typed -->
+    <string name="edit_paragraph_text">단락 텍스트</string>
+    <!-- Note: rotate the picture a quarter turn -->
+    <string name="edit_turn_left">왼쪽으로 회전</string>
+    <string name="edit_turn_right">오른쪽으로 회전</string>
+
+    <!-- Fill & Sign: what a tap places -->
+    <string name="fill_element_text">텍스트</string>
+    <!-- Note: an X mark -->
+    <string name="fill_element_cross">X 표시</string>
+    <string name="fill_element_check">체크 표시</string>
+    <string name="fill_element_dot">점</string>
+    <string name="fill_element_box">둥근 상자</string>
+    <!-- Note: a straight line (a shape), as on a form to strike something out -->
+    <string name="fill_element_line">선</string>
+    <string name="fill_element_signature">서명</string>
+    <string name="fill_element_initials">이니셜</string>
+
+    <!-- Fill & Sign: the toolbar -->
+    <string name="fill_add_text">텍스트 추가</string>
+    <string name="fill_add_cross">X 표시 추가</string>
+    <string name="fill_add_check">체크 표시 추가</string>
+    <string name="fill_add_dot">점 추가</string>
+    <string name="fill_add_box">둥근 상자 추가</string>
+    <!-- Note: a straight line (a shape) -->
+    <string name="fill_add_line">선 추가</string>
+    <string name="fill_sign_or_initials">서명 또는 이니셜 추가</string>
+
+    <!-- Fill & Sign: the Sign panel -->
+    <string name="fill_add_signature">서명 추가</string>
+    <string name="fill_add_initials">이니셜 추가</string>
+    <string name="fill_your_signature">내 서명</string>
+    <string name="fill_your_initials">내 이니셜</string>
+    <string name="fill_clear_signature">저장된 서명 지우기</string>
+    <string name="fill_clear_initials">저장된 이니셜 지우기</string>
+    <string name="fill_tap_place_signature">서명을 배치할 위치를 탭하세요</string>
+    <string name="fill_tap_place_initials">이니셜을 배치할 위치를 탭하세요</string>
+
+    <!-- Fill & Sign: making a signature or initials -->
+    <string name="fill_create_signature">서명 만들기</string>
+    <string name="fill_create_initials">이니셜 만들기</string>
+    <string name="fill_draw_signature_first">먼저 서명을 그려주세요</string>
+    <string name="fill_draw_initials_first">먼저 이니셜을 그려주세요</string>
+    <!-- Note: tab: draw the signature with a finger -->
+    <string name="fill_tab_draw">그리기</string>
+    <!-- Note: tab: take the signature from a picture -->
+    <string name="fill_tab_image">이미지</string>
+    <string name="fill_draw_signature_here">여기에 서명을 그리세요</string>
+    <string name="fill_draw_initials_here">여기에 이니셜을 그리세요</string>
+    <string name="fill_save_to_device">기기에 저장</string>
+
+    <!-- Fill & Sign: the menu over a placed element -->
+    <string name="fill_smaller">작게</string>
+    <string name="fill_bigger">크게</string>
+    <string name="fill_colour">색상</string>
+
+    <!-- Form fields: the top bar while a field is filled in -->
+    <!-- Note: empties the field being filled in -->
+    <string name="forms_reset">초기화</string>
+    <string name="forms_previous_field">이전 필드</string>
+    <string name="forms_next_field">다음 필드</string>
+
+    <!-- ================================================================== -->
+    <!-- Messages: notices at the bottom of the screen, progress, errors -->
+    <!-- ================================================================== -->
+    <!-- Messages: opening documents -->
+    <string name="msg_engine_not_started">PdfCraft를 시작할 수 없습니다.</string>
+    <string name="msg_file_moved">이 파일이 이동되었거나 삭제되었습니다.</string>
+    <string name="msg_opened_own_copy">PdfCraft 사본을 열었습니다. 원본을 수정하려면 해당 파일이 있는 앱에서 다시 여세요.</string>
+    <!-- "Open file" is the name of the button on Home that picks a file. -->
+    <string name="msg_file_access_lost">PdfCraft에서 이 파일을 더 이상 열 수 없습니다. 원래 앱이나 \'파일 열기\'를 통해 다시 여세요.</string>
+
+    <!-- Messages: undo and redo. %1$s is the name of the edit, as the engine gives it (for example "Add comment"). -->
+    <string name="msg_undone">%1$s 실행 취소됨</string>
+    <string name="msg_redone">%1$s 다시 실행됨</string>
+
+    <!-- Messages: viewer tools -->
+    <string name="msg_tool_blocked_security">문서의 보안 설정으로 인해 이 도구를 사용할 수 없습니다.</string>
+    <!-- Draw tool: lines drawn are turned into neat shapes. -->
+    <string name="msg_snap_to_shape_on">도형 자동 맞춤 켜짐</string>
+
+    <!-- Messages: Find. %1$s is the text that was searched for. -->
+    <string name="msg_search_image_only">이 파일의 글자가 이미지로 되어 있어 아직 검색할 수 없습니다.</string>
+    <string name="msg_search_no_matches">“%1$s”에 대한 검색 결과 없음</string>
+
+    <!-- Messages: share and print -->
+    <!-- Subject of the email when a document is shared. %1$s is the document's title. -->
+    <string name="msg_share_subject">%1$s 이메일 전송</string>
+    <string name="msg_print_disabled">인쇄 불가: 작성자가 이 문서의 인쇄를 비활성화했습니다.</string>
+
+    <!-- Messages: saving. %1$s is a file name; %2$s is its size (for example "1.2 MB"). -->
+    <string name="msg_saved_copy">사본이 저장되었습니다</string>
+    <string name="msg_saved_downloads">Download에 %1$s(으)로 저장됨</string>
+    <!-- %1$s: the file's name; %2$s: the folder's -->
+    <string name="msg_saved_in_folder">%2$s에 %1$s(으)로 저장됨</string>
+    <string name="msg_scan_folder_lost">스캔 저장 폴더에 더 이상 접근할 수 없어 %1$s을(를) Download에 저장했습니다.</string>
+    <string name="msg_saved_downloads_size">Download에 %1$s(으)로 저장됨 (%2$s)</string>
+
+    <!-- Messages: Read aloud -->
+    <string name="msg_read_aloud_encrypted">비밀번호로 보호된 문서에는 소리내어 읽기를 사용할 수 없습니다.</string>
+    <string name="msg_read_aloud_resumed">중단한 위치부터 계속 읽는 중</string>
+    <!-- Button: read the document from the beginning again. -->
+    <string name="msg_read_aloud_start_over">처음부터 다시</string>
+
+    <!-- Messages: bookmarks. %1$s is the bookmark's name (for example "Page 3"). -->
+    <string name="msg_bookmark_added">%1$s 책갈피 추가됨</string>
+    <string name="msg_bookmark_removed">%1$s 책갈피 제거됨</string>
+    <string name="msg_bookmarks_cleared">책갈피 모두 지워짐</string>
+
+    <!-- Messages: voice comments -->
+    <string name="msg_voice_no_storage">녹음할 저장 공간이 부족합니다. 공간을 확보한 후 다시 시도하세요.</string>
+    <string name="msg_voice_no_mic">음성 주석을 사용하려면 마이크 접근 권한이 필요합니다.</string>
+
+    <!-- Messages: copying text -->
+    <!-- Label of a comment's text put on the clipboard (a noun). -->
+    <string name="msg_clip_comment">주석</string>
+    <!-- Label of text selected in a PDF and put on the clipboard. -->
+    <string name="msg_clip_pdf_text">PDF 텍스트</string>
+    <string name="msg_copied">복사됨</string>
+    <string name="msg_copy_not_allowed">이 문서는 텍스트 복사를 허용하지 않습니다.</string>
+
+    <!-- Messages: Recognize text (OCR) -->
+    <string name="msg_busy_preparing_ocr">텍스트 인식 준비 중…</string>
+    <string name="msg_ocr_not_installed">이 빌드에는 텍스트 인식 기능이 설치되어 있지 않습니다.</string>
+    <string name="msg_busy_recognizing">텍스트 인식 중…</string>
+    <string name="msg_ocr_done">텍스트를 인식했습니다(영어). 이제 선택, 복사, 검색 및 강조 표시를 할 수 있습니다.</string>
+    <string name="msg_ocr_nothing">인식이 필요한 페이지가 없습니다</string>
+
+    <!-- Messages: Fill & Sign -->
+    <string name="msg_place_signature">서명을 배치할 위치를 탭하세요</string>
+    <string name="msg_place_initials">이니셜을 배치할 위치를 탭하세요</string>
+    <string name="msg_image_unreadable">해당 이미지를 읽을 수 없습니다.</string>
+
+    <!-- Messages: digital IDs and signing -->
+    <string name="msg_sign_read_only">이 문서는 수정할 수 없으므로 서명할 수 없습니다.</string>
+    <!-- %1$s is the reason, a sentence. -->
+    <string name="msg_id_cannot_sign">이 디지털 ID로 문서에 서명할 수 없습니다. %1$s</string>
+    <!-- %1$s is the name of the person the digital ID belongs to. -->
+    <string name="msg_id_added">%1$s의 디지털 ID가 추가되었습니다</string>
+    <!-- %1$s is the reason the file was refused. -->
+    <string name="msg_id_unusable">PdfCraft에서 이 파일을 디지털 ID로 사용할 수 없습니다: %1$s</string>
+    <string name="msg_busy_creating_id">디지털 ID 만드는 중…</string>
+    <string name="msg_id_created">디지털 ID가 생성되었습니다</string>
+    <string name="msg_busy_signing">서명 중…</string>
+    <string name="msg_signed_saved">서명 및 저장됨</string>
+    <!-- %1$s is the file name. "Save a copy" is the name of the button shown with this message. -->
+    <string name="msg_signed_not_saved">서명되었지만 %1$s을(를) 현재 위치에서 변경할 수 없습니다. 서명된 파일을 보관하려면 사본을 저장하세요.</string>
+
+    <!-- Messages: a document's signatures, on opening it. %1$s is the signer's name. -->
+    <string name="msg_sig_invalid">이 문서의 서명이 유효하지 않습니다.</string>
+    <string name="msg_sig_some_invalid">이 문서에 유효하지 않은 서명이 하나 이상 있습니다.</string>
+    <string name="msg_sig_valid">%1$s이(가) 서명함. 서명이 유효합니다.</string>
+    <string name="msg_sig_valid_unknown">알 수 없는 서명자가 서명함. 서명이 유효합니다.</string>
+    <!-- Shown only when the document has two or more signatures. -->
+    <plurals name="msg_sig_all_valid">
+        <item quantity="one">서명 %1$d개가 유효합니다.</item>
+        <item quantity="other">서명 %1$d개가 모두 유효합니다.</item>
+    </plurals>
+    <string name="msg_sig_unverified">%1$s이(가) 서명함. 문서는 이후 변경되지 않았으나 서명자가 확인되지 않았습니다.</string>
+    <string name="msg_sig_unverified_unknown">알 수 없는 서명자가 서명함. 문서는 이후 변경되지 않았으나 서명자가 확인되지 않았습니다.</string>
+    <string name="msg_sig_some_unverified">서명됨. 일부 서명자가 확인되지 않았습니다.</string>
+    <!-- Button that opens the signatures' details (a noun). -->
+    <string name="msg_sig_details">세부 정보</string>
+    <string name="msg_signer_trusted">이 기기에서 %1$s을(를) 신뢰합니다</string>
+    <string name="msg_signer_trusted_unknown">이 기기에서 이 서명자를 신뢰합니다</string>
+
+    <!-- Messages: Edit PDF, adding a picture -->
+    <string name="msg_picture_unreadable">이미지를 읽을 수 없습니다.</string>
+    <string name="msg_gif_not_supported">GIF 이미지는 추가할 수 없습니다.</string>
+
+    <!-- Messages: forms -->
+    <string name="msg_form_cleared">양식 지워짐</string>
+    <string name="msg_button_submit">이 버튼은 양식을 온라인으로 전송하며, PdfCraft에서는 지원하지 않습니다.</string>
+    <!-- Words remembered from form fields, offered while typing. -->
+    <string name="msg_suggestions_cleared">추천 기록 지워짐</string>
+
+    <!-- Messages: picked files. %1$s is a file name. -->
+    <string name="msg_that_file_unreadable">해당 파일을 읽을 수 없습니다.</string>
+    <string name="msg_named_file_unreadable">%1$s 파일을 읽을 수 없습니다.</string>
+    <string name="msg_files_unreadable">파일을 읽을 수 없습니다.</string>
+
+    <!-- Messages: tool jobs (progress texts and results) -->
+    <string name="msg_busy_compressing">압축 중…</string>
+    <string name="msg_compress_no_gain">이 파일은 이미 더 이상 줄일 수 없을 만큼 작습니다.</string>
+    <string name="msg_busy_combining">합치는 중…</string>
+    <string name="msg_busy_setting_password">비밀번호 설정 중…</string>
+    <string name="msg_crop_all">모든 페이지가 잘렸습니다.</string>
+    <string name="msg_crop_page">페이지가 잘렸습니다.</string>
+    <!-- %1$s is a file format, for example DOCX. -->
+    <string name="msg_busy_exporting_to">%1$s(으)로 내보내는 중…</string>
+    <string name="msg_busy_exporting_images">이미지 내보내는 중…</string>
+    <!-- %1$d is the page being exported, %2$d how many pages there are. -->
+    <string name="msg_busy_exporting_page">%1$d / %2$d페이지 내보내는 중…</string>
+    <!-- Pictures/PdfCraft is a folder on the phone: keep it as it is. -->
+    <plurals name="msg_images_saved">
+        <item quantity="one">이미지 %1$d장이 Pictures/PdfCraft에 저장됨</item>
+        <item quantity="other">이미지 %1$d장이 Pictures/PdfCraft에 저장됨</item>
+    </plurals>
+    <string name="msg_busy_creating_pdf">PDF 만드는 중…</string>
+    <!-- Create PDF takes at most this many files at once. -->
+    <plurals name="msg_create_first_files">
+        <item quantity="one">처음 %1$d개 파일만 사용되었습니다.</item>
+        <item quantity="other">처음 %1$d개 파일만 사용되었습니다.</item>
+    </plurals>
+    <string name="msg_busy_extracting">추출 중…</string>
+
+    <!-- Messages: Scan. %1$d is the page being cleaned up, %2$d how many pages there are. -->
+    <string name="msg_busy_saving_scan">스캔 저장 중…</string>
+    <string name="msg_busy_cleaning_page">%1$d / %2$d페이지 보정 중…</string>
+
+    <!-- Messages: Home and files. %1$s is a file name. -->
+    <string name="msg_rename_exists">%1$s 파일이 이미 존재합니다.</string>
+    <string name="msg_rename_failed">파일 이름을 바꿀 수 없습니다.</string>
+    <string name="msg_rename_not_here">이 위치에서는 파일 이름을 바꿀 수 없습니다.</string>
+    <string name="msg_duplicated">Download에 %1$s(으)로 복제됨</string>
+    <string name="msg_delete_failed">파일을 삭제할 수 없습니다.</string>
+    <string name="msg_delete_not_allowed">PdfCraft에서 %1$s을(를) 삭제할 수 없습니다. 파일을 연 앱에서 허용하지 않습니다. 해당 앱에서 삭제하거나 최근 항목에서 제거하세요.</string>
+    <string name="msg_file_deleted">%1$s 삭제됨</string>
+
+    <!-- ================================================================== -->
+    <!-- Files, notifications and errors from the system -->
+    <!-- ================================================================== -->
+    <!-- Files: engine and file failures shown to the reader -->
+    <string name="files_error_needs_password">이 문서는 비밀번호로 보호되어 있습니다.</string>
+    <string name="files_error_generic">문제가 발생했습니다.</string>
+    <!-- Translator note: a file handed to the app has no location on the phone -->
+    <string name="files_error_no_path">파일 경로가 없습니다.</string>
+    <string name="files_error_write">파일을 쓸 수 없습니다.</string>
+    <string name="files_error_share">파일을 공유할 수 없습니다.</string>
+    <string name="files_error_share_no_space">공유할 저장 공간이 부족합니다. 공간을 확보한 후 다시 시도하세요.</string>
+    <!-- Translator note: Downloads is the phone's Downloads folder -->
+    <string name="files_error_save_downloads">Download 폴더에 파일을 저장할 수 없습니다.</string>
+    <string name="files_error_save_image">이미지를 저장할 수 없습니다.</string>
+
+    <!-- Files: where a document is, as the file details show it -->
+    <!-- Translator note: the phone's own storage; a folder path may follow it, as in "Internal storage/Documents" -->
+    <string name="files_location_internal_storage">내부 저장소</string>
+    <!-- Translator note: shown when the folder of a file on the phone isn't known -->
+    <string name="files_location_this_device">이 기기</string>
+    <!-- Translator note: the phone's Downloads folder -->
+    <string name="files_location_downloads">Download</string>
+    <!-- Translator note: Android's photos, videos and audio collection, which provided the file -->
+    <string name="files_location_media">미디어</string>
+    <!-- Translator note: the file came from another app that didn't give its name -->
+    <string name="files_location_another_app">다른 앱</string>
+
+    <!-- Files: names the app gives -->
+    <!-- Translator note: a chosen folder's name when its storage provider gives none -->
+    <string name="files_folder_unnamed">폴더</string>
+    <!-- Translator note: the name of a bookmark the reader adds to a page. %1$d is the page number -->
+    <string name="files_bookmark_page">%1$d페이지</string>
+
+    <!-- Main: messages when Android can't do what was asked -->
+    <string name="main_error_no_app">이 기기에 해당 작업을 수행할 수 있는 앱이 없습니다.</string>
+    <string name="main_error_not_allowed">Android에서 허용하지 않았습니다.</string>
+    <string name="main_error_print_not_allowed">이 문서는 인쇄가 허용되지 않습니다.</string>
+
+    <!-- Service: the Read aloud notification -->
+    <!-- Translator note: the notification's text while the document is being read out -->
+    <string name="service_notification_reading">소리내어 읽는 중</string>
+    <!-- Translator note: the notification's text while reading is paused -->
+    <string name="service_notification_paused">일시 정지됨</string>
+    <!-- Translator note: notification button that jumps back 15 seconds in the reading -->
+    <string name="service_action_back">15초 뒤로</string>
+    <!-- Translator note: notification button that jumps forward 15 seconds in the reading -->
+    <string name="service_action_forward">15초 앞으로</string>
+    <!-- Translator note: notification button that stops reading aloud -->
+    <string name="service_action_stop">중지</string>
+</resources>
